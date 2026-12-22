@@ -1,5 +1,5 @@
 ---
-description: Add one week's live costs to that week's breakeven. Work them out from your bank statement and check them together.
+description: See your live weekly expenses for one week, line by line, from your bank statement or typed in.
 disable-model-invocation: false
 ---
 
