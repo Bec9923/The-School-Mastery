@@ -1,5 +1,5 @@
 ---
-description: Set up your weekly breakeven budget, fixed costs, wages, and the number your clinic must hit before profit starts.
+description: Set up your Yearly Breakeven, the costs your clinic must cover before profit starts, shown as a weekly figure.
 disable-model-invocation: false
 ---
 
